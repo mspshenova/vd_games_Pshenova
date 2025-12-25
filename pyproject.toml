@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "vd_games"
+version = "0.1.0"
+description = "Brain Games: VD Edition"
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+
+[project.scripts]
+vd-progression = "scripts.vd_progression:main"
+vd-prime = "scripts.vd_prime:main"
